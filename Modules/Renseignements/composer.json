@@ -1,0 +1,25 @@
+{
+    "name": "nwidart/renseignements",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Renseignements\\Providers\\RenseignementsServiceProvider"
+            ],
+            "aliases": {
+                
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Renseignements\\": ""
+        }
+    }
+}

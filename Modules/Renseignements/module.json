@@ -1,0 +1,16 @@
+{
+    "name": "Renseignements",
+    "alias": "renseignements",
+    "description": "",
+    "keywords": [],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\Renseignements\\Providers\\RenseignementsServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

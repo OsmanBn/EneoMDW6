@@ -1,0 +1,16 @@
+{
+    "Authorization": true,
+    "Customer": true,
+    "CutOff": true,
+    "Dispatching": true,
+    "Feeder": true,
+    "Freak": true,
+    "GC": true,
+    "Monitoring": true,
+    "Prepaid": true,
+    "Program": true,
+    "RH": true,
+    "Renseignements": true,
+    "Supply": true,
+    "ToDoList": true
+}

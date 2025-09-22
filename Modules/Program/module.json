@@ -1,0 +1,16 @@
+{
+    "name": "Program",
+    "alias": "program",
+    "description": "",
+    "keywords": [],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\Program\\Providers\\ProgramServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

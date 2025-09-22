@@ -1,0 +1,16 @@
+{
+    "name": "RH",
+    "alias": "rh",
+    "description": "",
+    "keywords": [],
+    "active": 0,
+    "order": 0,
+    "providers": [
+        "Modules\\RH\\Providers\\RHServiceProvider"
+    ],
+    "aliases": [],
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

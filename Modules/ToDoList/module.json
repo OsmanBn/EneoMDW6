@@ -1,0 +1,16 @@
+{
+    "name": "ToDoList",
+    "alias": "todolist",
+    "description": "",
+    "keywords": [],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\ToDoList\\Providers\\ToDoListServiceProvider"
+    ],
+    "aliases": [],
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}
